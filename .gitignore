@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+**/node_modules/
+/.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+target/
+*.class
+
+# Logs
+logs/
+*.log
+*.logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+*.pem
+*.key
+
+# Backup and scratch files
+*.backup
+*.bak
+*.orig
+*.tmp
+phase3_inspection_and_plan.md*
+
+# IDE and Editor files
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
